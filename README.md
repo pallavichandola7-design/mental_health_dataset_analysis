@@ -53,7 +53,7 @@ The main objective of this project was to:
 ## 🔮 Future Improvements
 - Perform deeper analysis using more variables  
 - Use advanced visualizations  
-- Apply machine learning models for predictions  
+- Apply machine learning models for predictions
 
 ## 👩‍💻 Author
 Pallavi
